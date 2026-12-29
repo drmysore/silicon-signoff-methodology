@@ -1,0 +1,17 @@
+package(default_visibility = ["//visibility:public"])
+
+py_library(
+    name = "methodology",
+    srcs = glob(["methodology/*.py"]),
+)
+
+py_test(
+    name = "methodology_test",
+    srcs = ["tests/test_methodology.py"],
+    deps = [":methodology"],
+)
+
+filegroup(
+    name = "rust_parser_srcs",
+    srcs = glob(["rust-parser/src/*.rs", "rust-parser/Cargo.toml"]),
+)

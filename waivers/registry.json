@@ -1,0 +1,62 @@
+[
+  {
+    "waiver_id": "W-101",
+    "tool": "lint",
+    "rule_id": "UNUSEDSIGNAL",
+    "file_glob": "rtl/mxu_tile.sv",
+    "owner": "maya@example.com",
+    "ticket": "HW-412",
+    "justification": "Intentional observability hook tied off in production top-level wrapper.",
+    "expires": "2027-02-15",
+    "max_severity": "WARNING",
+    "human_approved": true
+  },
+  {
+    "waiver_id": "W-102",
+    "tool": "cdc",
+    "rule_id": "RECONVERGENCE",
+    "file_glob": "rtl/dma_eng.sv",
+    "owner": "dev@example.com",
+    "ticket": "HW-455",
+    "justification": "Gray-coded pointer bundle verified mutually exclusive by SVA_GRAY_STEP.",
+    "expires": "2026-11-01",
+    "max_severity": "WARNING",
+    "human_approved": true
+  },
+  {
+    "waiver_id": "W-103",
+    "tool": "lint",
+    "rule_id": "*",
+    "file_glob": "**/*",
+    "owner": "temp@example.com",
+    "ticket": "HW-499",
+    "justification": "Blanket silence rule to speed up bring-up.",
+    "expires": "2027-01-30",
+    "max_severity": "ERROR",
+    "human_approved": true
+  },
+  {
+    "waiver_id": "W-104",
+    "tool": "lint",
+    "rule_id": "WIDTH",
+    "file_glob": "rtl/mxu_tile.sv",
+    "owner": "",
+    "ticket": "",
+    "justification": "too short",
+    "expires": "2027-03-01",
+    "max_severity": "WARNING",
+    "human_approved": false
+  },
+  {
+    "waiver_id": "W-105",
+    "tool": "lint",
+    "rule_id": "STYLE",
+    "file_glob": "rtl/unused_block.sv",
+    "owner": "priya@example.com",
+    "ticket": "HW-510",
+    "justification": "Legacy formatting exception retained after block refactor.",
+    "expires": "2027-03-01",
+    "max_severity": "WARNING",
+    "human_approved": true
+  }
+]

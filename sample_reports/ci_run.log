@@ -1,0 +1,8 @@
+# Sample multi-tool RTL signoff report corpus
+LINT|mxu_tile|WARNING|WIDTH|rtl/mxu_tile.sv:42|Operator expects 32 bits
+LINT|mxu_tile|WARNING|UNUSEDSIGNAL|rtl/mxu_tile.sv:88|Debug counter unconnected in tapeout build
+CDC|noc_router|ERROR|UNSYNC_RESET|rtl/noc_router.sv:18|Async reset crosses clk_a->clk_b without sync
+CDC|dma_eng|WARNING|RECONVERGENCE|rtl/dma_eng.sv:64|2-flop synced signals reconverge in mux
+FORMAL|mxu_tile|PASS|SVA_NO_OVERFLOW|sva/mxu_tile_sva.sv:12|Bounded k=16 proved
+FORMAL|dma_eng|FAIL|SVA_NO_STALL|sva/dma_sva.sv:29|Counterexample at cycle 9
+%Warning-CASEINCOMPLETE: rtl/arbiter.sv:51:8: Case values incompletely covered

@@ -1,0 +1,24 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  rust-and-python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test Rust signoff parser
+        run: cargo test --manifest-path rust-parser/Cargo.toml
+      - name: Build Rust parser (release)
+        run: cargo build --release --manifest-path rust-parser/Cargo.toml
+      - name: Test Python methodology engine
+        run: python3 -m unittest discover -s tests -v
+      - name: Generate signoff evidence dashboard
+        run: python3 scripts/run_signoff.py

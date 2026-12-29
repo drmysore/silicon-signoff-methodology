@@ -1,0 +1,6 @@
+[package]
+name = "signoff_parser"
+version = "0.1.0"
+edition = "2021"
+description = "Fast parser converting RTL Lint, CDC, and Formal/SVA reports into canonical JSONL signoff records."
+license = "MIT"
